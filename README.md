@@ -1,6 +1,8 @@
 # Fase 5 - Evaluación Final POA - Problema 3
 
-Fundamentos de Programación (213022) - UNAD - Grupo 717
+Fundamentos de Programación (213022) 
+UNAD 
+Grupo 717
 Estudiante: Juan Manuel Delgado Avila
 
 Programa en Python que determina qué artículos de un inventario necesitan reabastecimiento.
